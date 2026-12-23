@@ -1,8 +1,8 @@
 {
   "best_model": "Huber Regression",
-  "rmse": 54.5011,
-  "mae": 38.1115,
-  "r2": 0.4507,
+  "rmse": 54.7441,
+  "mae": 38.4866,
+  "r2": 0.452,
   "test_real_pct": 100.0,
   "feature_cols": [
     "temp",
@@ -33,38 +33,38 @@
     "aqi_rolling_72h",
     "aqi_rolling_96h"
   ],
-  "training_rows": 12311,
-  "trained_at": "2026-12-22 09:57:39",
+  "training_rows": 12335,
+  "trained_at": "2026-12-23 09:43:46",
   "all_results": [
     {
       "model": "Random Forest",
-      "rmse": 68.8153,
-      "mae": 56.1305,
-      "r2": 0.1243
+      "rmse": 72.0294,
+      "mae": 58.686,
+      "r2": 0.0512
     },
     {
       "model": "Gradient Boosting",
-      "rmse": 71.0136,
-      "mae": 59.1278,
-      "r2": 0.0675
+      "rmse": 74.4456,
+      "mae": 62.6115,
+      "r2": -0.0135
     },
     {
       "model": "XGBoost",
-      "rmse": 71.6042,
-      "mae": 58.7802,
-      "r2": 0.0519
+      "rmse": 76.221,
+      "mae": 62.0838,
+      "r2": -0.0624
     },
     {
       "model": "Huber Regression",
-      "rmse": 54.5011,
-      "mae": 38.1115,
-      "r2": 0.4507
+      "rmse": 54.7441,
+      "mae": 38.4866,
+      "r2": 0.452
     },
     {
       "model": "Keras Neural Network",
-      "rmse": 78.0093,
-      "mae": 63.7434,
-      "r2": -0.1253
+      "rmse": 85.5248,
+      "mae": 73.4279,
+      "r2": -0.3376
     }
   ]
 }
